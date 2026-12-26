@@ -87,6 +87,10 @@ Open the local URL displayed in your terminal.
 - Dark and light themes
 - Backend integration
 
+## 📸 Project Preview
+
+![To-Do List Application](./screenshot/todo_preview.png)
+
 ## 👨‍💻 Author
 
 Developed as a hands-on React.js project to strengthen frontend development and state management skills.
